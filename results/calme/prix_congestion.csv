@@ -1,0 +1,3 @@
+ressource,port,jour,heure,prix_congestion_eur,sature_par_trafic_de_fond
+berth,JMK,6,11,1.39,False
+berth,TUN,5,9,45.82,False

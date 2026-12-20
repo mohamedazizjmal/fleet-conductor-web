@@ -1,0 +1,9 @@
+ship_id,name,company_id,ship_class,build_year,imo,gt,loa_m,beam_m,draft_m,pax_max,crew,speed_min_kn,speed_service_kn,speed_max_kn,installed_power_mw,prop_motor_power_mw,hotel_load_sea_mw,hotel_load_port_mw,sfoc_g_kwh,fuels_allowed,main_fuel,scrubber,shore_power,hs_comfort_max_m,hs_safety_max_m,cii_rating_ref,basin,homeport_id,quality_dims,quality_power,quality_hotel_sfoc
+S1,MSC World Europa,MSC,World,2022,,215863,333.3,47.0,9.2,6762,2138,10,19,22.7,80,40,18,14,165,LNG|MGO,LNG,false,true,3.5,7.0,B,Ouest,BCN,verifie,installee_secondaire|propulsion_estimee,estime
+S2,Costa Smeralda,COSTA,Excellence,2019,9781889,185010,337.0,42.0,8.8,6554,1646,10,17,21.5,64,37,16,12,160,LNG|MGO,LNG,false,true,3.5,7.0,B,Ouest,GOA,verifie,verifie_chantier,estime
+S3,MSC Grandiosa,MSC,Meraviglia-Plus,2019,9803613,181541,331.43,43.0,8.8,6334,1704,10,18,22.3,67.2,38.4,15,11,190,HFO|MGO,HFO,true,true,3.5,7.0,C,Ouest,MRS,verifie,verifie,estime
+S4,Costa Fascinosa,COSTA,Concordia,2012,9479864,114417,290.2,35.5,8.2,3800,1100,10,19.6,22.0,75.6,42,11,8,200,HFO|MGO,MGO,false,true,3.0,6.5,D,Centre-Adriatique,CIV,verifie_chantier,verifie_chantier,estime
+S5,Celebrity Apex,CELEBRITY,Edge,2020,9838383,130818,306.0,39.0,8.0,3385,1320,10,21.8,22.7,55,30,12,9,190,HFO|MGO,HFO,true,true,3.0,6.5,C,Est,PIR,verifie_armateur,installee_secondaire|propulsion_estimee,estime
+S6,Viking Venus,VIKING,Viking Ocean,2021,9833175,47842,228.2,28.8,6.45,930,465,8,17,20.0,23.52,14.5,5,3.5,195,MGO,MGO,false,true,2.5,5.5,B,Centre-Adriatique,TRS,verifie,verifie,estime
+S7,Silver Dawn,SILVERSEA,Muse,2021,,40855,212.8,27.0,6.55,596,411,8,17,21.0,26.1,17,4.5,3,195,MGO,MGO,false,true,2.5,5.5,B,Est,PIR,verifie_chantier,verifie_chantier,estime
+S8,Le Lapérouse,PONANT,Ponant Explorers,2018,,9976,131.5,18.0,4.6,184,110,6,12.5,15.0,6.4,4,1.5,1,200,MGO,MGO,false,true,2.0,4.5,A,Repositionnement,PIR,verifie_chantier,verifie_chantier,estime

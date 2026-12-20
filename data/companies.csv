@@ -1,0 +1,7 @@
+company_id,name,group,country,notes
+MSC,MSC Cruises,MSC Group,CH,Armateur des navires S1 et S3
+COSTA,Costa Crociere,Carnival Corporation,IT,Armateur des navires S2 et S4
+CELEBRITY,Celebrity Cruises,Royal Caribbean Group,US,Même groupe que Silversea (mise en commun FuelEU intra-groupe possible)
+VIKING,Viking Ocean Cruises,Viking Holdings,CH,Indépendant
+SILVERSEA,Silversea Cruises,Royal Caribbean Group,MC,Même groupe que Celebrity
+PONANT,Ponant,Artémis,FR,Indépendant - navire d'expédition

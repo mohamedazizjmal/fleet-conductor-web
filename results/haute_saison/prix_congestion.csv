@@ -1,0 +1,7 @@
+ressource,port,jour,heure,prix_congestion_eur,sature_par_trafic_de_fond
+berth,CIV,1,10,28.94,False
+berth,IST,4,14,5148.87,False
+berth,MSN,2,10,8633.76,False
+berth,NAP,3,14,7416.15,False
+berth,TUN,2,15,2522.41,False
+berth,TUN,5,16,16733.33,False

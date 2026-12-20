@@ -1,0 +1,8 @@
+zone_id,name,zone_type,lat_min,lat_max,lon_min,lon_max,center_lat,center_lon,radius_nm,notes
+RZ_MED_SECA,SECA Méditerranée,emission_control,30.0,46.0,-6.0,36.5,,,,Couvre toute la zone d'étude (géométrie simplifiée en rectangle)
+RZ_PELAGOS,Sanctuaire Pelagos,marine_protected,41.0,44.5,7.0,10.5,,,,Mammifères marins - rectangle approximatif du polygone réel
+RZ_VENICE_LAGOON,Lagune de Venise,port_restriction,45.30,45.55,12.15,12.45,,,,Accès interdit aux grands navires
+TSS_GIB,Dispositif de séparation du trafic - Gibraltar,traffic_separation,,,,,35.97,-5.50,12,Passage obligatoire dans le couloir est ou ouest
+TSS_BON,Dispositif de séparation du trafic - Bouches de Bonifacio,traffic_separation,,,,,41.33,9.25,6,Pilotage recommandé
+TSS_MES,Dispositif de séparation du trafic - Détroit de Messine,traffic_separation,,,,,38.23,15.63,5,Règles de navigation locales
+TSS_DAR,Dispositif de séparation du trafic - Dardanelles,traffic_separation,,,,,40.20,26.40,15,Détroits turcs - compte rendu et pilotage recommandé

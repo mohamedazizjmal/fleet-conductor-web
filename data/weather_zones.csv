@@ -1,0 +1,12 @@
+zone_id,name,dominant_wind,season,lat_min,lat_max,lon_min,lon_max,hs_extreme_m,risk_level,notes
+WZ_ALB,Mer d'Alboran et détroit de Gibraltar,Levante / Poniente,toute l'année,35.0,37.0,-6.0,-1.0,5.0,moyen,Vent canalisé par le détroit
+WZ_ALG,Bassin algéro-provençal,Variable,hiver,36.5,41.0,-1.0,7.0,7.0,moyen,Mer ouverte - houle longue
+WZ_LION,Golfe du Lion,Mistral / Tramontane,hiver-printemps,41.0,43.6,3.0,7.0,8.0,eleve,Zone la plus dangereuse de Méditerranée occidentale
+WZ_LIG,Mer Ligure,Libeccio,automne-hiver,42.5,44.5,7.0,10.5,5.5,moyen,Houle de sud-ouest vers Gênes
+WZ_TYR,Mer Tyrrhénienne,Libeccio / Sirocco,automne-hiver,38.0,42.5,9.5,16.0,6.0,moyen,
+WZ_SIC,Canal de Sicile,Sirocco,printemps-automne,35.0,38.5,10.0,15.5,6.0,moyen,Passage Tunisie-Sicile-Malte
+WZ_ION,Mer Ionienne,Sirocco / Gregale,hiver,35.0,40.5,15.5,21.0,7.0,moyen,
+WZ_ADR,Mer Adriatique,Bora / Sirocco,hiver,40.0,45.8,12.0,19.8,5.5,eleve,Bora : rafales brutales - fermetures de ports possibles
+WZ_AEG,Mer Égée,Meltem,été (juin-septembre),35.0,41.0,22.5,28.5,4.5,eleve,Vent de nord fort et persistant en saison de croisière
+WZ_LEV,Bassin levantin,Variable,hiver,31.0,37.0,26.0,36.0,6.0,faible,
+WZ_MAR,Mer de Marmara et détroits turcs,Poyraz / Lodos,hiver,40.0,41.2,26.0,29.5,3.5,moyen,Accès à Istanbul via les Dardanelles

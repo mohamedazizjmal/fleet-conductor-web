@@ -1,0 +1,42 @@
+entity_id,fields,value_used,source,url,note
+S1,gt|loa|beam|pax|crew|speed_max,215863|333.3|47|6762|2138|22.7,MSC Cruises (site officiel),https://www.msccruises.ca/our-cruises/ships/msc-world-europa,
+S1,draft|fuels|shore_power,9.2|LNG+MGO|oui,Baird Maritime (vessel review),https://www.bairdmaritime.com/?p=271979,
+S1,installed_power,80 MW,CruiseMapper,https://www.cruisemapper.com/ships/MSC-World-Europa-2183,Source secondaire - puissance de propulsion estimée
+S2,gt|loa|beam|pax|crew|installed_power|prop_power|speed_service,185010|337|42|6554|1646|64 MW|37 MW|17 kn,Meyer Turku (chantier),https://www.meyerturku.fi/en/products-and-technology/world-class-cruise-ships/costa-smeralda/,
+S2,draft|speed_max,8.8|21.5,Wikipedia,https://www.wikipedia.org/wiki/Costa_Smeralda_(ship),Tirant d'eau de conception 8.6 m selon le chantier
+S3,gt|loa|beam|pax|crew|speed_max,181541|331.43|43|6334|1704|22.3,Wikipedia / MSC Cruises,https://en.wikipedia.org/wiki/MSC_Grandiosa,MSC indique 20.1 kn de vitesse max sur son site
+S3,installed_power|prop_power,67.2 MW|2x19.2 MW,Cruising Journal,https://www.cruisingjournal.com/en/reportages/on-board-msc-grandiosa,
+S3,scrubber|shore_power,oui|oui,MSC Cruises (site officiel),https://www.msccruises.co.za/en-ZA/Our%20Cruises/Ships/MSC%20Grandiosa,Navire redéployé aux Caraïbes depuis déc. 2025 - déploiement en Méditerranée = scénario
+S4,gt|loa|beam|draft|speed_service|speed_max|installed_power|prop_power,114417|290.2|35.5|8.2|19.6|22|75.6 MW|42 MW,Fincantieri (fiche chantier),https://www.fincantieri.com/globalassets/prodotti-servizi/navi-da-crociera/costa/scheda_costa_favolosa_fascinosa.pdf,
+S4,pax|crew,3800|1100,Travel Weekly,https://www.travelweekly.com/Cruise/Costa-Cruise-Lines/Costa-Fascinosa,
+S4,shore_power,oui,Ship Technology,https://www.ship-technology.com/?p=9117,Équipé pour l'alimentation électrique à quai (AMP)
+S5,gt|draft|speed_service,130818|8.2 m (27 ft)|21.8,Celebrity Cruises (site officiel),https://www.celebritycruises.com/se/cruise-ships/celebrity-apex,
+S5,loa|beam|pax|crew|draft,306|39|3385|1320|8.0,Celebrity press center,https://celebritycruisespresscenter.com/ship/18/celebrity-apex,Valeur retenue 8.0 m
+S5,speed_max,22.7,Wikipedia,https://wikipedia.com/wiki/Celebrity_Apex,
+S5,installed_power,55 MW,CruiseMapper,https://www.cruisemapper.com/ships/Celebrity-Apex-1587,Source secondaire - propulsion/épurateur/prise à quai estimés
+S6,gt|loa|beam|draft|pax|crew,47842|228.2|28.8|6.45|930|465,Riviera Maritime Media / Fincantieri,https://www.rivieramm.com/news-content-hub/viking-venus-nordic-beauty-built-to-be-green-63559,
+S6,installed_power|prop_power|speed_service|speed_max,23.52 MW|2x7.25 MW|17|20,Baird Maritime,https://www.bairdmaritime.com/?p=231989,
+S7,gt|loa|beam|draft|speed_service|speed_max|prop_power|gensets,40855|212.8|27.0|6.55|17|21|2x8.5 MW|4x6.525 MW,Fincantieri (fiche chantier),https://www.fincantieri.com/en/products-and-services/cruise-ships/silver-dawn,
+S7,pax|crew,596|411,Travel Weekly,https://www.travelweekly.com/Cruise/Silversea/Silver-Dawn/Cruise-p58801058,
+S8,gt|loa|beam|draft|speed_service|speed_max|installed_power|prop_power,9976|131.5|18|4.6|12.5|15|6.4 MW|2x2 MW,Fincantieri,https://www.fincantieri.com/en/products-and-services/cruise-ships/le-laperouse,
+S8,pax|crew,184|110,Tauck,https://www.tauck.co.uk/ships/le-laperouse,
+PMI,max_ships_per_day|max_megaships_per_day|max_pax_per_day,3|1 (>5000 pax)|8500,Travel Weekly UK / CruiseMapper,https://travelweekly.co.uk/news/palma-to-reduce-cruise-ship-berths-in-summer-from-2027,7500 pax/jour en été à partir de 2027
+DBV,max_ships_per_day|max_pax_per_day|min_stay_h,2|4000|8,Travel Daily News,https://www.traveldailynews.com/?p=462559,Les sources varient (4000 à 5000 pax selon les années)
+JTR,max_pax_per_day,8000,Greek City Times,https://greekcitytimes.com/2026/06/09/santorini-cruise-passenger-cap-2026/,En 2026 chaque navire compte pour 100% de sa capacité
+VCE,max_gt|max_loa,25000 GT|180 m,The Art Newspaper / Cruise Critic,https://www.theartnewspaper.com/2021/07/14/italy-bans-cruise-ships-from-the-venice-lagoon-from-1-august,En vigueur depuis le 1er août 2021
+TIV,max_loa|max_draft,280 m|7.8 m,MedCruise,https://www.medcruise.com/?p=10100,Dimensions max au quai - mouillage disponible - pas de quota officiel trouvé
+VFR,max_ships_per_day|max_pax_per_ship,1|2500,Cruise Industry News / The Points Guy,https://cruiseindustrynews.com/cruise-news/2025/03/nice-cote-dazur-region-backtracks-on-cruise-ship-ban/,Règles changeantes - un projet préfectoral évoque 3000 pax/escale (Maritime Executive)
+MRS,shore_power_connectors,3,Wego (blog),https://blog.wego.com/mediterranean-cruise-ship-restrictions/,Source secondaire - à confirmer auprès du Port de Marseille
+PORTS,passagers_croisiere_an,voir colonne passagers_source de ports.csv,Wikipédia : List of busiest cruise ports by passengers (chiffres des autorités portuaires),https://en.wikipedia.org/wiki/List_of_busiest_cruise_ports_by_passengers,BCN CIV MRS PIR NAP GOA JMK JTR PMO CFU LIV VLC SVN DBV MSN VCE RHO TIV AGP CAG AJA VFR
+MLA,passagers_croisiere_an,849088 (2024),National Statistics Office Malta,https://nso.gov.mt/cruise-passengers-q4-2024/,
+TUN,passagers_croisiere_an,223000 (2024),African Manager (données OMMP),https://africanmanager.com/le-port-de-la-goulette-sapprete-a-accueillir-160-000-touristes-dici-la-fin-de-lannee-2026/,
+IBZ,passagers_croisiere_an,579485 (2024),Forbes España / IBESTAT,https://forbes.es/?p=781931,
+KUS,passagers_croisiere_an,818000 (janv.-nov. 2024),Hürriyet Daily News,https://hurriyetdailynews.com/cruise-ships-bring-1-9-million-travelers-in-11-months-203542,
+IST,passagers_croisiere_an,402226 (janv.-oct. 2024),Daily Sabah,https://www.dailysabah.com/business/tourism/turkiye-hosts-nearly-18m-cruise-passengers-in-january-october,
+LMS,passagers_croisiere_an,109000 (2024),Cyprus Mail,https://cyprus-mail.com/2025/04/10/limassol-port-expects-140-cruise-ships-160000-passengers,
+TNG,passagers_croisiere_an,137000 (estimation 2025),Les Afriques,https://lesafriques.com/en/2026/11/morocco-cruise-2025-383231-passengers-africa/,68 555 au 1er semestre 2025 doublé
+PMI,passagers_croisiere_an,1800000 (prévision 2025),Ultima Hora,https://www.ultimahora.es/noticias/local/2025/05/05/2380167/llegan-palma-cruceros-siete-dias-mas-hace-ano.html,
+CTA,passagers_croisiere_an,200000 (prévision 2024),Italpress,https://www.italpress.com/?p=447817,
+TRS,passagers_croisiere_an,475000 (prévision 2024),Seatrade Cruise,https://www.seatrade-cruise.com/ports-destinations/italy-projects-13-8m-cruise-passengers-this-year-,
+ALY,passagers_croisiere_an,50000 (estimation),MedCruise,https://www.medcruise.com/?p=50054,25 180 passagers au 14 juillet 2023
+REAL_WEEK,itineraires_reels,voir data/itineraires_reels_2025-10-06.csv,gangwaze.com / icruise.com / cruisecheap.com,,horaires d'origine publiés par les compagnies

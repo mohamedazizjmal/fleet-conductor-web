@@ -1,0 +1,13 @@
+reg_id,name,authority,category,parameter,value,unit,in_force_since,notes
+MARPOL_VI_SECA,MARPOL Annexe VI - Règle 14 - SECA Méditerranée,OMI,soufre,sulfur_max,0.10,%,2025-05-01,Sinon fioul lourd avec épurateur
+EU_SULPHUR_BERTH,Directive (UE) 2016/802 - soufre à quai,UE,soufre,sulfur_max_at_berth,0.10,%,2010-01-01,S'applique après 2 h à quai dans un port de l'UE
+EU_ETS_INTRA,EU ETS maritime - trajets UE-UE et escales UE,UE,carbone,emission_coverage,100,%,2024-01-01,Inclut les émissions à quai
+EU_ETS_EXTRA,EU ETS maritime - trajets UE / hors UE,UE,carbone,emission_coverage,50,%,2024-01-01,Ex. Marseille → La Goulette
+EU_ETS_PHASE,EU ETS - montée en charge,UE,carbone,surrender_share_2026,100,%,2026-01-01,40% en 2024 - 70% en 2025 - 100% dès 2026 - prix de la tonne en paramètre
+FUELEU_GHG,FuelEU Maritime - intensité GES,UE,carbone,ghg_intensity_target_2025_2029,89.34,gCO2e/MJ,2025-01-01,Mise en commun (pooling) autorisée - pénalité ~2400 EUR/t VLSFO-équivalent
+FUELEU_OPS,FuelEU Maritime - branchement électrique à quai,UE,energie,ops_mandatory_from,2030,annee,2030-01-01,Navires à passagers ≥ 5000 GT dans les ports TEN-T - scénario prospectif
+IMO_CII,Indicateur d'intensité carbone (CII),OMI,carbone,rating_scale,A-E,classe,2023-01-01,D 3 ans de suite ou E → plan correctif
+VENICE_DECREE,Décret Venise - grands navires,Italie,acces_port,max_gt_lagoon,25000,GT,2021-08-01,Interdit aussi les navires de plus de 180 m - report vers Marghera ou Trieste
+PELAGOS_SPEED,Pelagos - vitesse recommandée,Accord Pelagos (FR-IT-MC),environnement,recommended_speed_max,13,kn,,Recommandation volontaire - paramètre à vérifier
+COLREG_R10,COLREG Règle 10 - dispositifs de séparation du trafic,OMI,securite,mandatory_lane,true,bool,1977-07-15,Passage obligatoire dans le couloir du bon sens
+PORT_DAILY_CAPS,Quotas locaux d'escales / de passagers,Autorités locales,surtourisme,see_ports_csv,,,,Valeurs dans ports.csv - à vérifier sur les sites officiels

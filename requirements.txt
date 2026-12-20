@@ -1,0 +1,9 @@
+numpy
+scipy
+pandas
+ortools
+plotly
+dash
+global-land-mask
+neo4j
+requests

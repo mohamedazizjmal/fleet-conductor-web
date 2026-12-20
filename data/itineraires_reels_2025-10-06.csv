@@ -1,0 +1,40 @@
+ship_id,date,jour,escale,port_id,statut,source
+S1,2025-10-06,0,Naples,NAP,escale,https://gangwaze.com/cruise-lines/msc-cruises/msc-world-europa/2025-10-05/7-nights
+S1,2025-10-07,1,Taormina,TAO,escale,https://gangwaze.com/cruise-lines/msc-cruises/msc-world-europa/2025-10-05/7-nights
+S1,2025-10-08,2,La Valette,MLA,escale,https://gangwaze.com/cruise-lines/msc-cruises/msc-world-europa/2025-10-05/7-nights
+S1,2025-10-09,3,En mer,,mer,https://gangwaze.com/cruise-lines/msc-cruises/msc-world-europa/2025-10-05/7-nights
+S1,2025-10-10,4,Barcelone,BCN,escale,https://gangwaze.com/cruise-lines/msc-cruises/msc-world-europa/2025-10-05/7-nights
+S1,2025-10-11,5,Marseille,MRS,escale,https://gangwaze.com/cruise-lines/msc-cruises/msc-world-europa/2025-10-05/7-nights
+S1,2025-10-12,6,Gênes,GOA,escale,https://gangwaze.com/cruise-lines/msc-cruises/msc-world-europa/2025-10-05/7-nights
+S2,2025-10-06,0,En mer,,mer,https://www.icruise.com/itineraries/7-night-mediterranean-cruise_costa-smeralda_10-3-2025.html
+S2,2025-10-07,1,Cagliari,CAG,escale,https://www.icruise.com/itineraries/7-night-mediterranean-cruise_costa-smeralda_10-3-2025.html
+S2,2025-10-08,2,Naples,NAP,escale,https://www.icruise.com/itineraries/7-night-mediterranean-cruise_costa-smeralda_10-3-2025.html
+S2,2025-10-09,3,Civitavecchia (Rome),CIV,escale,https://www.icruise.com/itineraries/7-night-mediterranean-cruise_costa-smeralda_10-3-2025.html
+S2,2025-10-10,4,Gênes,GOA,escale,https://www.icruise.com/itineraries/7-night-mediterranean-cruise_costa-smeralda_10-10-2025.html
+S2,2025-10-11,5,Marseille,MRS,escale,https://www.icruise.com/itineraries/7-night-mediterranean-cruise_costa-smeralda_10-10-2025.html
+S2,2025-10-12,6,Barcelone,BCN,escale,https://www.icruise.com/itineraries/7-night-mediterranean-cruise_costa-smeralda_10-10-2025.html
+S3,2025-10-06,0,Palerme,PMO,escale,https://gangwaze.com/cruise-lines/msc-cruises/msc-grandiosa/2025-10-06/7-nights
+S3,2025-10-07,1,En mer,,mer,https://gangwaze.com/cruise-lines/msc-cruises/msc-grandiosa/2025-10-06/7-nights
+S3,2025-10-08,2,Ibiza,IBZ,escale,https://gangwaze.com/cruise-lines/msc-cruises/msc-grandiosa/2025-10-06/7-nights
+S3,2025-10-09,3,Valence,VLC,escale,https://gangwaze.com/cruise-lines/msc-cruises/msc-grandiosa/2025-10-06/7-nights
+S3,2025-10-10,4,Marseille,MRS,escale,https://gangwaze.com/cruise-lines/msc-cruises/msc-grandiosa/2025-10-06/7-nights
+S3,2025-10-11,5,Gênes,GOA,escale,https://gangwaze.com/cruise-lines/msc-cruises/msc-grandiosa/2025-10-06/7-nights
+S3,2025-10-12,6,Civitavecchia (Rome),CIV,escale,https://gangwaze.com/cruise-lines/msc-cruises/msc-grandiosa/2025-10-06/7-nights
+S4,2025-10-06,0,En mer,,mer,https://gangwaze.com/cruise-lines/costa-cruises/costa-fascinosa/2025-09-29/10-nights
+S4,2025-10-07,1,Marseille,MRS,escale,https://gangwaze.com/cruise-lines/costa-cruises/costa-fascinosa/2025-09-29/10-nights
+S4,2025-10-08,2,Savone,SVN,escale,https://gangwaze.com/cruise-lines/costa-cruises/costa-fascinosa/2025-09-29/10-nights
+S4,2025-10-09,3,Barcelone,BCN,escale,https://gangwaze.com/cruise-lines/costa-cruises/costa-fascinosa/2025-09-29/10-nights
+S4,2025-10-10,4,En mer,,mer,https://gangwaze.com/cruise-lines/costa-cruises/costa-fascinosa/2025-10-09/10-nights
+S4,2025-10-11,5,Cadix,,hors Méditerranée,https://gangwaze.com/cruise-lines/costa-cruises/costa-fascinosa/2025-10-09/10-nights
+S4,2025-10-12,6,Tanger,TNG,escale,https://gangwaze.com/cruise-lines/costa-cruises/costa-fascinosa/2025-10-09/10-nights
+S5,2025-10-06,0,Atlantique (croisière Canaries et Portugal depuis Southampton),,hors Méditerranée,https://cruisecheap.com/itineraries/11-night-canaries-and-portugal-cruise_celebrity-apex_9-27-2025.html
+S5,2025-10-08,2,Southampton,,hors Méditerranée,https://www.cruisecheap.com/itineraries/11-night-canaries-and-portugal-cruise_celebrity-apex_10-8-2025.html
+S6,2025-10-06,0,Kobe (Japon),,hors Méditerranée,https://www.cruisecheap.com/itineraries/15-night-far-eastern-horizons-cruise_viking-venus_10-4-2025.html
+S7,2025-10-08,2,Lisbonne,,hors Méditerranée,https://icruise.com/itineraries/12-night-southampton-to-lisbon-cruise_silver-dawn_9-27-2025.html
+S8,2025-10-06,0,Portofino,,escale,https://www.cruisecheap.com/itineraries/7-night-southern-france-and-the-italian-riviera-by-sea-with-smithsonian-journeys-cruise_le-laperouse_10-2-2025.html
+S8,2025-10-07,1,Portovenere,,escale,https://www.cruisecheap.com/itineraries/7-night-southern-france-and-the-italian-riviera-by-sea-with-smithsonian-journeys-cruise_le-laperouse_10-2-2025.html
+S8,2025-10-08,2,Livourne,LIV,escale,https://www.cruisecheap.com/itineraries/7-night-southern-france-and-the-italian-riviera-by-sea-with-smithsonian-journeys-cruise_le-laperouse_10-2-2025.html
+S8,2025-10-09,3,Civitavecchia (Rome),CIV,escale,https://www.icruise.com/itineraries/8-night-mind-and-taste-buds-awake-with-the-mucem-in-the-mediterranean-cruise_le-laperouse_10-9-2025.html
+S8,2025-10-10,4,Agropoli,,escale,https://www.icruise.com/itineraries/8-night-mind-and-taste-buds-awake-with-the-mucem-in-the-mediterranean-cruise_le-laperouse_10-9-2025.html
+S8,2025-10-11,5,Reggio de Calabre,,escale,https://www.icruise.com/itineraries/8-night-mind-and-taste-buds-awake-with-the-mucem-in-the-mediterranean-cruise_le-laperouse_10-9-2025.html
+S8,2025-10-12,6,Catane,CTA,escale,https://www.icruise.com/itineraries/8-night-mind-and-taste-buds-awake-with-the-mucem-in-the-mediterranean-cruise_le-laperouse_10-9-2025.html

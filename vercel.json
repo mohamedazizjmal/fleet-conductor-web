@@ -1,0 +1,9 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "functions": {
+    "app.py": {
+      "maxDuration": 300,
+      "excludeFiles": "{docs/**,tests/**,tools/**,.github/**,data/meteo/**,**/__pycache__/**}"
+    }
+  }
+}

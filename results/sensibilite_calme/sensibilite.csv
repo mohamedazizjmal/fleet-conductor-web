@@ -1,0 +1,19 @@
+parametre,libelle,source,variation,F,cout,co2,malades,escales,ecart_cout_pct,ecart_co2_pct,escales_identiques_pct,navires_modifies,regret_eur,regret_pct,plan_ref_infaisable,ecart_borne,secondes
+fuel,Prix des carburants,"prix de marché, volatils",-20 %,572317,3953095,8942.5,13.1,36,-6.13,1.22,77.1,2,4233.0,0.107,,2.0341055115253977e-16,28.7
+fuel,Prix des carburants,"prix de marché, volatils",+20 %,1240416,4379106,8692.6,13.1,34,3.99,-1.61,71.4,2,3401.0,0.078,,1.8770372807874787e-16,30.2
+ets,Prix du CO₂ (EU ETS),marché du carbone,-20 %,820071,4200848,8933.3,13.1,36,-0.24,1.12,77.1,2,1724.0,0.041,,0.0,29.4
+ets,Prix du CO₂ (EU ETS),marché du carbone,+20 %,998572,4299550,8834.6,13.1,35,2.1,0.0,100.0,0,0.0,0.0,,-2.3316365453217034e-16,29.7
+hotel,Charge hôtelière des navires,estimée (non publiée),-20 %,598638,3979416,7631.2,13.1,36,-5.5,-13.62,77.1,2,894.0,0.022,,-3.889342553969893e-16,29.7
+hotel,Charge hôtelière des navires,estimée (non publiée),+20 %,1219739,4520716,10137.6,13.1,35,7.35,14.75,100.0,0,1096.0,0.024,,0.0,30.1
+sfoc,Consommation spécifique (SFOC),estimée (non publiée),-20 %,479828,3898610,7373.9,13.1,36,-7.42,-16.53,82.9,2,8334.0,0.214,,2.426187369885454e-16,29.1
+sfoc,Consommation spécifique (SFOC),estimée (non publiée),+20 %,1326818,4465508,10431.2,13.1,34,6.04,18.07,71.4,2,5387.0,0.121,,1.7548047338494853e-16,37.4
+beta,Effet des vagues sur la puissance (β),calibré sur la littérature,-20 %,909464,4210442,8831.6,13.1,35,-0.02,-0.03,100.0,0,0.0,0.0,,0.0,30.6
+beta,Effet des vagues sur la puissance (β),calibré sur la littérature,+20 %,910903,4211881,8837.5,13.1,35,0.02,0.03,100.0,0,0.0,0.0,,5.112086107206661e-16,29.9
+h0,Seuil de houle sans inconfort (h₀),hypothèse de modélisation,-20 %,915294,4211186,8834.6,38.5,35,0.0,0.0,100.0,0,0.0,0.0,,2.5437800267701217e-16,29.2
+h0,Seuil de houle sans inconfort (h₀),hypothèse de modélisation,+20 %,908073,4211223,8835.4,2.2,35,0.0,0.01,77.1,2,21.0,0.0,,3.8460138358421514e-16,29.9
+w_sat,Valeur d'un point de satisfaction,choix du décideur,-20 %,1541217,4051645,8692.6,13.1,34,-3.79,-1.61,71.4,2,29686.0,0.733,,1.5106937948232908e-16,29.8
+w_sat,Valeur d'un point de satisfaction,choix du décideur,+20 %,226037,4547993,9502.6,13.1,38,8.0,7.56,77.1,2,23427.0,0.515,,1.2875707787875892e-16,29.1
+w_sick,Coût d'un passager malade,choix du décideur,-20 %,909660,4211161,8834.6,13.1,35,0.0,0.0,100.0,0,0.0,0.0,,2.559535986295329e-16,29.1
+w_sick,Coût d'un passager malade,choix du décideur,+20 %,910707,4211161,8834.6,13.1,35,0.0,0.0,100.0,0,0.0,0.0,,3.8348875218463e-16,30.6
+occup,Occupation des ports (autres compagnies),trafic de fond synthétique,-20 %,906191,4207169,8843.1,13.1,35,-0.09,0.1,88.6,1,3993.0,0.095,,2.569334328127631e-16,30.9
+occup,Occupation des ports (autres compagnies),trafic de fond synthétique,+20 %,933207,4312310,9064.7,12.5,36,2.4,2.61,34.3,6,,,"capacités dépassées à IST, JMK, JTR, MLA, MSN, NAP",1.2474762570677957e-16,24.7

@@ -1,0 +1,677 @@
+{
+  "scenario": "calme",
+  "info": {
+    "co2": [
+      8067.064242831068,
+      12025.455565085133
+    ],
+    "sat": [
+      816778.0,
+      1288701.0
+    ],
+    "seconds": 529.5720233917236,
+    "columns": 318
+  },
+  "points": [
+    {
+      "id": "A-cout_min",
+      "origine": "ancre",
+      "cost": 3696333.774863309,
+      "co2": 8574.634589696774,
+      "sick": 8.420091295945504,
+      "sat": 816778.0,
+      "calls": 32,
+      "fuel_t": 2845.076315741825,
+      "ets": 457879.61155322485,
+      "plans": {
+        "S1": "BCN (J0 19h) -> MRS J1 9h-17h -> GOA J2 9h-17h -> TUN J4 9h-17h -> CAG J5 9h-17h -> BCN (J7 7h)",
+        "S2": "GOA (J0 19h) -> CAG J2 7h-17h -> TUN J3 9h-17h -> PMO J4 9h-17h -> NAP J5 9h-19h -> GOA (J7 7h)",
+        "S3": "MRS (J0 17h) -> GOA J1 9h-17h -> PMO J3 9h-17h -> TUN J4 9h-17h -> CAG J5 9h-19h -> MRS (J7 7h)",
+        "S4": "CIV (J0 19h) -> CAG J2 7h-17h -> TUN J3 9h-17h -> PMO J4 9h-19h -> MSN J5 7h-19h -> CIV (J7 7h)",
+        "S5": "PIR (J0 17h) -> KUS J1 9h-17h -> ALY J3 9h-19h -> RHO J5 7h-17h -> JMK J6 9h-19h -> PIR (J7 7h)",
+        "S6": "TRS (J0 17h) -> MSN J2 9h-17h -> CFU J3 9h-17h -> TIV J4 9h-19h -> DBV J5 7h-17h -> TRS (J7 7h)",
+        "S7": "PIR (J0 19h) -> JMK J1 7h-17h -> IST J3 7h-19h -> KUS J5 9h-17h -> JTR J6 9h-17h mouillage -> PIR (J7 7h)",
+        "S8": "PIR (J0 17h) -> MSN J2 9h-17h -> PMO J3 9h-17h -> CAG J4 9h-17h -> PMI J6 9h-17h -> BCN (J7 9h)"
+      },
+      "per_ship": {
+        "S1": {
+          "cost": 801593,
+          "co2": 1520.2,
+          "sick": 0.0,
+          "sat": 189336
+        },
+        "S2": {
+          "cost": 670179,
+          "co2": 1251.3,
+          "sick": 0.0,
+          "sat": 190066
+        },
+        "S3": {
+          "cost": 628400,
+          "co2": 1657.8,
+          "sick": 0.0,
+          "sat": 171018
+        },
+        "S4": {
+          "cost": 544502,
+          "co2": 1298.2,
+          "sick": 0.0,
+          "sat": 102600
+        },
+        "S5": {
+          "cost": 441456,
+          "co2": 1290.4,
+          "sick": 0.0,
+          "sat": 108320
+        },
+        "S6": {
+          "cost": 308825,
+          "co2": 792.9,
+          "sick": 0.0,
+          "sat": 28830
+        },
+        "S7": {
+          "cost": 204847,
+          "co2": 490.1,
+          "sick": 8.4,
+          "sat": 21456
+        },
+        "S8": {
+          "cost": 96532,
+          "co2": 273.7,
+          "sick": 0.0,
+          "sat": 5152
+        }
+      },
+      "pareto": true
+    },
+    {
+      "id": "A-co2_min",
+      "origine": "ancre",
+      "cost": 3851289.0394808426,
+      "co2": 8067.064242831068,
+      "sick": 17.179607684693195,
+      "sat": 888790.0,
+      "calls": 32,
+      "fuel_t": 2676.146764994741,
+      "ets": 462252.92812766135,
+      "plans": {
+        "S2": "GOA (J0 19h) -> CAG J2 7h-17h -> TUN J3 9h-17h -> PMO J4 9h-17h -> NAP J5 9h-19h -> GOA (J7 7h)",
+        "S6": "TRS (J0 17h) -> MSN J2 9h-17h -> CFU J3 9h-17h -> TIV J4 9h-19h -> DBV J5 7h-17h -> TRS (J7 7h)",
+        "S7": "PIR (J0 19h) -> JMK J1 7h-17h -> IST J3 7h-19h -> KUS J5 9h-17h -> JTR J6 9h-17h mouillage -> PIR (J7 7h)",
+        "S8": "PIR (J0 17h) -> MSN J2 9h-17h -> PMO J3 9h-17h -> AJA J5 9h-17h -> MRS J6 9h-17h OPS -> BCN (J7 9h)",
+        "S1": "BCN (J0 19h) -> MRS J1 9h-17h OPS -> GOA J2 9h-19h OPS -> CIV J3 9h-19h -> CAG J5 7h-17h -> BCN (J7 7h)",
+        "S3": "MRS (J0 17h) -> GOA J1 9h-17h OPS -> CIV J2 9h-19h -> TUN J4 7h-17h -> CAG J5 9h-19h -> MRS (J7 7h)",
+        "S4": "CIV (J0 19h) -> PMO J2 7h-19h -> MSN J3 7h-17h -> MLA J4 7h-19h OPS -> NAP J6 7h-17h -> CIV (J7 7h)",
+        "S5": "PIR (J0 19h) -> JTR J1 9h-19h mouillage -> KUS J2 7h-19h -> IST J4 7h-19h OPS -> JMK J6 7h-19h -> PIR (J7 7h)"
+      },
+      "per_ship": {
+        "S2": {
+          "cost": 670179,
+          "co2": 1251.3,
+          "sick": 0.0,
+          "sat": 190066
+        },
+        "S6": {
+          "cost": 308825,
+          "co2": 792.9,
+          "sick": 0.0,
+          "sat": 28830
+        },
+        "S7": {
+          "cost": 204847,
+          "co2": 490.1,
+          "sick": 8.4,
+          "sat": 21456
+        },
+        "S8": {
+          "cost": 96661,
+          "co2": 268.2,
+          "sick": 0.0,
+          "sat": 5336
+        },
+        "S1": {
+          "cost": 872108,
+          "co2": 1363.0,
+          "sick": 0.0,
+          "sat": 209622
+        },
+        "S3": {
+          "cost": 641139,
+          "co2": 1558.7,
+          "sick": 0.0,
+          "sat": 190020
+        },
+        "S4": {
+          "cost": 586084,
+          "co2": 1222.1,
+          "sick": 0.0,
+          "sat": 121600
+        },
+        "S5": {
+          "cost": 471445,
+          "co2": 1120.8,
+          "sick": 8.8,
+          "sat": 121860
+        }
+      },
+      "pareto": true
+    },
+    {
+      "id": "A-satisfaction_max",
+      "origine": "ancre",
+      "cost": 5557186.354068321,
+      "co2": 12025.455565085133,
+      "sick": 5.551398039306031,
+      "sat": 1288701.0,
+      "calls": 42,
+      "fuel_t": 3981.6205926995513,
+      "ets": 727145.3673715192,
+      "plans": {
+        "S1": "BCN (J0 19h) -> MRS J1 9h-17h -> CIV J2 9h-19h -> NAP J3 7h-17h -> MLA J4 9h-17h -> TUN J5 9h-17h -> BCN (J7 7h)",
+        "S2": "GOA (J0 17h) -> MRS J1 9h-17h -> BCN J2 9h-17h -> MLA J4 9h-17h -> NAP J5 9h-19h -> CIV J6 7h-17h -> GOA (J7 9h)",
+        "S3": "MRS (J0 17h) -> GOA J1 9h-17h -> NAP J2 9h-19h -> MSN J3 9h-19h -> MLA J4 9h-17h -> PMO J5 9h-17h -> CIV J6 7h-17h -> MRS (J7 9h)",
+        "S4": "CIV (J0 17h) -> MRS J1 9h-17h OPS -> BCN J2 9h-17h OPS -> AJA J3 9h-17h -> TUN J4 9h-17h -> MLA J5 9h-17h OPS -> NAP J6 9h-19h -> CIV (J7 9h)",
+        "S5": "PIR (J0 19h) -> JTR J1 9h-19h mouillage -> RHO J2 9h-17h -> ALY J3 9h-19h -> KUS J5 9h-19h -> JMK J6 7h-19h -> PIR (J7 7h)",
+        "S6": "TRS (J0 17h) -> MLA J2 9h-17h -> PMO J3 9h-17h -> MSN J4 7h-17h -> CFU J5 9h-17h -> DBV J6 9h-17h -> TRS (J7 9h)",
+        "S7": "PIR (J0 19h) -> JMK J1 7h-17h -> KUS J2 7h-17h -> LMS J4 9h-17h -> RHO J5 9h-17h -> JTR J6 9h-17h mouillage -> PIR (J7 7h)",
+        "S8": "PIR (J0 17h) -> MSN J2 9h-17h -> NAP J3 9h-19h -> CIV J4 7h-17h -> AJA J5 9h-17h -> MRS J6 9h-17h OPS -> BCN (J7 9h)"
+      },
+      "per_ship": {
+        "S1": {
+          "cost": 1079058,
+          "co2": 1933.4,
+          "sick": 0.0,
+          "sat": 290766
+        },
+        "S2": {
+          "cost": 1052563,
+          "co2": 1859.5,
+          "sick": 0.0,
+          "sat": 294930
+        },
+        "S3": {
+          "cost": 1024117,
+          "co2": 2317.9,
+          "sick": 0.0,
+          "sat": 310366
+        },
+        "S4": {
+          "cost": 1059702,
+          "co2": 2514.0,
+          "sick": 0.0,
+          "sat": 186200
+        },
+        "S5": {
+          "cost": 548096,
+          "co2": 1428.5,
+          "sick": 0.0,
+          "sat": 138785
+        },
+        "S6": {
+          "cost": 419630,
+          "co2": 1068.7,
+          "sick": 0.0,
+          "sat": 36270
+        },
+        "S7": {
+          "cost": 262578,
+          "co2": 607.9,
+          "sick": 5.6,
+          "sat": 23840
+        },
+        "S8": {
+          "cost": 111442,
+          "co2": 295.6,
+          "sick": 0.0,
+          "sat": 7544
+        }
+      },
+      "pareto": true
+    },
+    {
+      "id": "P02",
+      "origine": "epsilon",
+      "eps_co2": 12025.455565085133,
+      "eps_sat": 911162.6,
+      "cost": 3786463.9843598804,
+      "co2": 8479.773545267079,
+      "sick": 13.095146045336257,
+      "sat": 917563.0,
+      "calls": 32,
+      "fuel_t": 2816.4695032462546,
+      "ets": 427521.41989021364,
+      "plans": {
+        "S2": "GOA (J0 19h) -> NAP J2 7h-17h -> PMO J3 9h-17h -> TUN J4 9h-17h -> CAG J5 9h-19h -> GOA (J7 7h)",
+        "S6": "TRS (J0 17h) -> MSN J2 9h-17h -> CFU J3 9h-17h -> TIV J4 9h-19h -> DBV J5 7h-17h -> TRS (J7 7h)",
+        "S7": "PIR (J0 19h) -> JMK J1 7h-17h -> IST J3 7h-19h -> KUS J5 9h-17h -> JTR J6 9h-17h mouillage -> PIR (J7 7h)",
+        "S8": "PIR (J0 17h) -> MSN J2 9h-17h -> PMO J3 9h-17h -> TUN J4 9h-17h -> CAG J5 9h-17h -> BCN (J7 9h)",
+        "S1": "BCN (J0 19h) -> TUN J2 9h-17h -> PMO J3 9h-17h -> NAP J4 7h-17h -> CIV J5 7h-17h -> BCN (J7 7h)",
+        "S4": "CIV (J0 19h) -> TUN J2 7h-19h -> MLA J4 7h-19h OPS -> MSN J5 9h-17h -> NAP J6 9h-19h -> CIV (J7 9h)",
+        "S5": "PIR (J0 19h) -> IST J2 7h-19h -> KUS J4 7h-19h -> RHO J5 9h-17h -> JMK J6 9h-19h -> PIR (J7 7h)",
+        "S3": "MRS (J0 19h) -> CIV J2 7h-17h -> NAP J3 7h-17h -> PMO J4 9h-17h -> TUN J5 9h-17h -> MRS (J7 7h)"
+      },
+      "per_ship": {
+        "S2": {
+          "cost": 670172,
+          "co2": 1251.4,
+          "sick": 0.0,
+          "sat": 190066
+        },
+        "S6": {
+          "cost": 308825,
+          "co2": 792.9,
+          "sick": 0.0,
+          "sat": 28830
+        },
+        "S7": {
+          "cost": 204847,
+          "co2": 490.1,
+          "sick": 8.4,
+          "sat": 21456
+        },
+        "S8": {
+          "cost": 92352,
+          "co2": 275.1,
+          "sick": 0.0,
+          "sat": 4968
+        },
+        "S1": {
+          "cost": 843003,
+          "co2": 1556.8,
+          "sick": 0.0,
+          "sat": 223146
+        },
+        "S4": {
+          "cost": 559484,
+          "co2": 1264.4,
+          "sick": 0.0,
+          "sat": 121600
+        },
+        "S5": {
+          "cost": 448652,
+          "co2": 1210.8,
+          "sick": 4.7,
+          "sat": 118475
+        },
+        "S3": {
+          "cost": 659129,
+          "co2": 1638.4,
+          "sick": 0.0,
+          "sat": 209022
+        }
+      },
+      "pareto": true
+    },
+    {
+      "id": "P03",
+      "origine": "epsilon",
+      "eps_co2": 12025.455565085133,
+      "eps_sat": 1005547.2,
+      "cost": 3969558.532766694,
+      "co2": 8533.147545255926,
+      "sick": 17.179607684693195,
+      "sat": 1006150.0,
+      "calls": 33,
+      "fuel_t": 2839.702588900728,
+      "ets": 426076.60466022446,
+      "plans": {
+        "S6": "TRS (J0 17h) -> MSN J2 9h-17h -> CFU J3 9h-17h -> TIV J4 9h-19h -> DBV J5 7h-17h -> TRS (J7 7h)",
+        "S7": "PIR (J0 19h) -> JMK J1 7h-17h -> IST J3 7h-19h -> KUS J5 9h-17h -> JTR J6 9h-17h mouillage -> PIR (J7 7h)",
+        "S8": "PIR (J0 17h) -> MSN J2 9h-17h -> PMO J3 9h-17h -> TUN J4 9h-17h -> CAG J5 9h-17h -> BCN (J7 9h)",
+        "S5": "PIR (J0 19h) -> JTR J1 9h-19h mouillage -> KUS J2 7h-19h -> IST J4 7h-19h OPS -> JMK J6 7h-19h -> PIR (J7 7h)",
+        "S1": "BCN (J0 19h) -> TUN J2 9h-17h -> PMO J3 9h-17h -> NAP J4 7h-17h -> CIV J5 7h-17h -> BCN (J7 7h)",
+        "S2": "GOA (J0 19h) -> CIV J1 9h-19h -> NAP J2 7h-17h -> MSN J3 9h-19h -> MLA J4 9h-17h -> TUN J5 9h-17h -> GOA (J7 7h)",
+        "S4": "CIV (J0 19h) -> TUN J2 7h-19h -> MLA J4 7h-19h OPS -> MSN J5 9h-17h -> NAP J6 9h-19h -> CIV (J7 9h)",
+        "S3": "MRS (J0 19h) -> CIV J2 7h-17h -> NAP J3 7h-17h -> PMO J4 9h-17h -> TUN J5 9h-17h -> MRS (J7 7h)"
+      },
+      "per_ship": {
+        "S6": {
+          "cost": 308825,
+          "co2": 792.9,
+          "sick": 0.0,
+          "sat": 28830
+        },
+        "S7": {
+          "cost": 204847,
+          "co2": 490.1,
+          "sick": 8.4,
+          "sat": 21456
+        },
+        "S8": {
+          "cost": 92352,
+          "co2": 275.1,
+          "sick": 0.0,
+          "sat": 4968
+        },
+        "S5": {
+          "cost": 471445,
+          "co2": 1120.8,
+          "sick": 8.8,
+          "sat": 121860
+        },
+        "S1": {
+          "cost": 843003,
+          "co2": 1556.8,
+          "sick": 0.0,
+          "sat": 223146
+        },
+        "S2": {
+          "cost": 830474,
+          "co2": 1394.7,
+          "sick": 0.0,
+          "sat": 275268
+        },
+        "S4": {
+          "cost": 559484,
+          "co2": 1264.4,
+          "sick": 0.0,
+          "sat": 121600
+        },
+        "S3": {
+          "cost": 659129,
+          "co2": 1638.4,
+          "sick": 0.0,
+          "sat": 209022
+        }
+      },
+      "pareto": true
+    },
+    {
+      "id": "P04",
+      "origine": "epsilon",
+      "eps_co2": 12025.455565085133,
+      "eps_sat": 1099931.8,
+      "cost": 4211161.359074752,
+      "co2": 8834.556925395062,
+      "sick": 13.095146045336257,
+      "sat": 1101199.0,
+      "calls": 35,
+      "fuel_t": 2942.526808709662,
+      "ets": 441941.91818814527,
+      "plans": {
+        "S6": "TRS (J0 17h) -> MSN J2 9h-17h -> CFU J3 9h-17h -> TIV J4 9h-19h -> DBV J5 7h-17h -> TRS (J7 7h)",
+        "S7": "PIR (J0 19h) -> JMK J1 7h-17h -> IST J3 7h-19h -> KUS J5 9h-17h -> JTR J6 9h-17h mouillage -> PIR (J7 7h)",
+        "S8": "PIR (J0 17h) -> MSN J2 9h-17h -> PMO J3 9h-17h -> TUN J4 9h-17h -> CAG J5 9h-17h -> BCN (J7 9h)",
+        "S2": "GOA (J0 19h) -> TUN J2 9h-17h -> MLA J3 9h-17h -> MSN J4 7h-17h -> NAP J5 9h-19h -> CIV J6 7h-17h -> GOA (J7 9h)",
+        "S3": "MRS (J0 17h) -> GOA J1 9h-17h -> CIV J2 9h-19h -> NAP J3 9h-19h -> PMO J4 9h-17h -> TUN J5 9h-17h -> MRS (J7 7h)",
+        "S4": "CIV (J0 19h) -> TUN J2 7h-19h -> MLA J4 7h-19h OPS -> MSN J5 9h-17h -> NAP J6 9h-19h -> CIV (J7 9h)",
+        "S5": "PIR (J0 19h) -> IST J2 7h-19h -> KUS J4 7h-19h -> RHO J5 9h-17h -> JMK J6 9h-19h -> PIR (J7 7h)",
+        "S1": "BCN (J0 19h) -> MRS J1 9h-17h -> CIV J2 9h-19h -> NAP J3 9h-19h -> PMO J4 9h-17h -> TUN J5 9h-17h -> BCN (J7 7h)"
+      },
+      "per_ship": {
+        "S6": {
+          "cost": 308825,
+          "co2": 792.9,
+          "sick": 0.0,
+          "sat": 28830
+        },
+        "S7": {
+          "cost": 204847,
+          "co2": 490.1,
+          "sick": 8.4,
+          "sat": 21456
+        },
+        "S8": {
+          "cost": 92352,
+          "co2": 275.1,
+          "sick": 0.0,
+          "sat": 4968
+        },
+        "S2": {
+          "cost": 830486,
+          "co2": 1394.6,
+          "sick": 0.0,
+          "sat": 275268
+        },
+        "S3": {
+          "cost": 764008,
+          "co2": 1707.9,
+          "sick": 0.0,
+          "sat": 253360
+        },
+        "S4": {
+          "cost": 559484,
+          "co2": 1264.4,
+          "sick": 0.0,
+          "sat": 121600
+        },
+        "S5": {
+          "cost": 448652,
+          "co2": 1210.8,
+          "sick": 4.7,
+          "sat": 118475
+        },
+        "S1": {
+          "cost": 1002507,
+          "co2": 1698.9,
+          "sick": 0.0,
+          "sat": 277242
+        }
+      },
+      "pareto": true
+    },
+    {
+      "id": "P05",
+      "origine": "epsilon",
+      "eps_co2": 12025.455565085133,
+      "eps_sat": 1194316.4,
+      "cost": 4544302.500700362,
+      "co2": 9197.884929861237,
+      "sick": 17.179607684693195,
+      "sat": 1194564.0,
+      "calls": 39,
+      "fuel_t": 3057.3030022244257,
+      "ets": 495850.15211503627,
+      "plans": {
+        "S6": "TRS (J0 17h) -> MSN J2 9h-17h -> CFU J3 9h-17h -> TIV J4 9h-19h -> DBV J5 7h-17h -> TRS (J7 7h)",
+        "S7": "PIR (J0 19h) -> JMK J1 7h-17h -> IST J3 7h-19h -> KUS J5 9h-17h -> JTR J6 9h-17h mouillage -> PIR (J7 7h)",
+        "S5": "PIR (J0 19h) -> JTR J1 9h-19h mouillage -> KUS J2 7h-19h -> IST J4 7h-19h OPS -> JMK J6 7h-19h -> PIR (J7 7h)",
+        "S8": "PIR (J0 17h) -> MSN J2 9h-17h -> NAP J3 9h-19h -> CIV J4 7h-17h -> AJA J5 9h-17h -> MRS J6 9h-17h OPS -> BCN (J7 9h)",
+        "S2": "GOA (J0 19h) -> TUN J2 9h-17h -> MLA J3 9h-17h -> MSN J4 7h-17h -> NAP J5 9h-19h -> CIV J6 7h-17h -> GOA (J7 9h)",
+        "S1": "BCN (J0 19h) -> MRS J1 9h-17h -> CIV J2 9h-19h -> NAP J3 9h-19h -> PMO J4 9h-17h -> TUN J5 9h-17h -> BCN (J7 7h)",
+        "S4": "CIV (J0 17h) -> NAP J1 7h-17h -> PMO J2 9h-19h -> MSN J3 7h-17h -> MLA J4 7h-17h OPS -> TUN J5 9h-17h -> CAG J6 9h-17h -> CIV (J7 9h)",
+        "S3": "MRS (J0 17h) -> CAG J1 9h-17h -> TUN J2 9h-17h -> PMO J3 9h-17h -> NAP J4 7h-17h -> CIV J5 7h-17h -> GOA J6 9h-17h -> MRS (J7 9h)"
+      },
+      "per_ship": {
+        "S6": {
+          "cost": 308825,
+          "co2": 792.9,
+          "sick": 0.0,
+          "sat": 28830
+        },
+        "S7": {
+          "cost": 204847,
+          "co2": 490.1,
+          "sick": 8.4,
+          "sat": 21456
+        },
+        "S5": {
+          "cost": 471445,
+          "co2": 1120.8,
+          "sick": 8.8,
+          "sat": 121860
+        },
+        "S8": {
+          "cost": 111442,
+          "co2": 295.6,
+          "sick": 0.0,
+          "sat": 7544
+        },
+        "S2": {
+          "cost": 830486,
+          "co2": 1394.6,
+          "sick": 0.0,
+          "sat": 275268
+        },
+        "S1": {
+          "cost": 1002507,
+          "co2": 1698.9,
+          "sick": 0.0,
+          "sat": 277242
+        },
+        "S4": {
+          "cost": 717230,
+          "co2": 1450.0,
+          "sick": 0.0,
+          "sat": 171000
+        },
+        "S3": {
+          "cost": 897521,
+          "co2": 1955.1,
+          "sick": 0.0,
+          "sat": 291364
+        }
+      },
+      "pareto": true
+    },
+    {
+      "id": "P10",
+      "origine": "epsilon",
+      "eps_co2": 10705.991791000444,
+      "eps_sat": 1099931.8,
+      "cost": 4211193.360089894,
+      "co2": 8834.668250874685,
+      "sick": 13.095146045336257,
+      "sat": 1101199.0,
+      "calls": 35,
+      "fuel_t": 2942.5672907022526,
+      "ets": 441949.71097171895,
+      "plans": {
+        "S6": "TRS (J0 17h) -> MSN J2 9h-17h -> CFU J3 9h-17h -> TIV J4 9h-19h -> DBV J5 7h-17h -> TRS (J7 7h)",
+        "S7": "PIR (J0 19h) -> JMK J1 7h-17h -> IST J3 7h-19h -> KUS J5 9h-17h -> JTR J6 9h-17h mouillage -> PIR (J7 7h)",
+        "S8": "PIR (J0 17h) -> MSN J2 9h-17h -> PMO J3 9h-17h -> TUN J4 9h-17h -> CAG J5 9h-17h -> BCN (J7 9h)",
+        "S2": "GOA (J0 19h) -> TUN J2 9h-17h -> MLA J3 9h-17h -> MSN J4 7h-17h -> NAP J5 9h-19h -> CIV J6 7h-17h -> GOA (J7 7h)",
+        "S3": "MRS (J0 17h) -> GOA J1 9h-17h -> CIV J2 9h-19h -> NAP J3 9h-19h -> PMO J4 9h-17h -> TUN J5 9h-17h -> MRS (J7 7h)",
+        "S4": "CIV (J0 19h) -> TUN J2 7h-19h -> MLA J4 7h-19h OPS -> MSN J5 9h-17h -> NAP J6 9h-19h -> CIV (J7 9h)",
+        "S5": "PIR (J0 19h) -> IST J2 7h-19h -> KUS J4 7h-19h -> RHO J5 9h-17h -> JMK J6 9h-19h -> PIR (J7 7h)",
+        "S1": "BCN (J0 19h) -> MRS J1 9h-17h -> CIV J2 9h-19h -> NAP J3 9h-19h -> PMO J4 9h-17h -> TUN J5 9h-17h -> BCN (J7 7h)"
+      },
+      "per_ship": {
+        "S6": {
+          "cost": 308825,
+          "co2": 792.9,
+          "sick": 0.0,
+          "sat": 28830
+        },
+        "S7": {
+          "cost": 204847,
+          "co2": 490.1,
+          "sick": 8.4,
+          "sat": 21456
+        },
+        "S8": {
+          "cost": 92352,
+          "co2": 275.1,
+          "sick": 0.0,
+          "sat": 4968
+        },
+        "S2": {
+          "cost": 830518,
+          "co2": 1394.7,
+          "sick": 0.0,
+          "sat": 275268
+        },
+        "S3": {
+          "cost": 764008,
+          "co2": 1707.9,
+          "sick": 0.0,
+          "sat": 253360
+        },
+        "S4": {
+          "cost": 559484,
+          "co2": 1264.4,
+          "sick": 0.0,
+          "sat": 121600
+        },
+        "S5": {
+          "cost": 448652,
+          "co2": 1210.8,
+          "sick": 4.7,
+          "sat": 118475
+        },
+        "S1": {
+          "cost": 1002507,
+          "co2": 1698.9,
+          "sick": 0.0,
+          "sat": 277242
+        }
+      },
+      "pareto": false
+    },
+    {
+      "id": "P20",
+      "origine": "epsilon",
+      "eps_co2": 8067.064242831068,
+      "eps_sat": 911162.6,
+      "cost": 3927008.4917204017,
+      "co2": 8063.835547878383,
+      "sick": 17.179607684693195,
+      "sat": 920752.0,
+      "calls": 32,
+      "fuel_t": 2675.036901880335,
+      "ets": 477488.85041757213,
+      "plans": {
+        "S6": "TRS (J0 17h) -> MSN J2 9h-17h -> CFU J3 9h-17h -> TIV J4 9h-19h -> DBV J5 7h-17h -> TRS (J7 7h)",
+        "S7": "PIR (J0 19h) -> JMK J1 7h-17h -> IST J3 7h-19h -> KUS J5 9h-17h -> JTR J6 9h-17h mouillage -> PIR (J7 7h)",
+        "S8": "PIR (J0 17h) -> MSN J2 9h-17h -> PMO J3 9h-17h -> TUN J4 9h-17h -> CAG J5 9h-17h -> BCN (J7 9h)",
+        "S1": "BCN (J0 19h) -> CAG J2 9h-19h -> CIV J4 7h-17h -> GOA J5 7h-17h OPS -> MRS J6 9h-17h OPS -> BCN (J7 7h)",
+        "S4": "CIV (J0 19h) -> PMO J2 7h-19h -> MSN J3 7h-17h -> MLA J4 7h-19h OPS -> NAP J6 7h-17h -> CIV (J7 7h)",
+        "S2": "GOA (J0 19h) -> CAG J2 7h-17h -> TUN J3 9h-19h -> NAP J5 7h-17h -> CIV J6 7h-17h -> GOA (J7 9h)",
+        "S5": "PIR (J0 19h) -> JTR J1 9h-17h mouillage -> KUS J2 7h-19h -> IST J4 7h-19h OPS -> JMK J6 7h-19h -> PIR (J7 7h)",
+        "S3": "MRS (J0 17h) -> GOA J1 9h-17h OPS -> CIV J2 9h-19h -> NAP J3 9h-19h -> CAG J5 7h-19h -> MRS (J7 7h)"
+      },
+      "per_ship": {
+        "S6": {
+          "cost": 308825,
+          "co2": 792.9,
+          "sick": 0.0,
+          "sat": 28830
+        },
+        "S7": {
+          "cost": 204847,
+          "co2": 490.1,
+          "sick": 8.4,
+          "sat": 21456
+        },
+        "S8": {
+          "cost": 92352,
+          "co2": 275.1,
+          "sick": 0.0,
+          "sat": 4968
+        },
+        "S1": {
+          "cost": 872175,
+          "co2": 1363.2,
+          "sick": 0.0,
+          "sat": 209622
+        },
+        "S4": {
+          "cost": 586084,
+          "co2": 1222.1,
+          "sick": 0.0,
+          "sat": 121600
+        },
+        "S2": {
+          "cost": 691972,
+          "co2": 1250.9,
+          "sick": 0.0,
+          "sat": 209728
+        },
+        "S5": {
+          "cost": 471100,
+          "co2": 1121.0,
+          "sick": 8.8,
+          "sat": 121860
+        },
+        "S3": {
+          "cost": 699652,
+          "co2": 1548.6,
+          "sick": 0.0,
+          "sat": 202688
+        }
+      },
+      "pareto": true
+    }
+  ]
+}
