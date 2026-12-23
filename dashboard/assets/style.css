@@ -195,3 +195,8 @@ body { font-family: var(--body); font-size: 16px; font-weight: 500; color: var(-
 .bubble-md p { margin: 0 0 6px; } .bubble-md p:last-child { margin-bottom: 0; }
 .bubble-md strong { color: #fff; text-shadow: 0 0 8px rgba(0,229,255,.5); }
 .bubble-md ul { margin: 4px 0; padding-left: 20px; }
+
+/* onglet Graphe Neo4j */
+.g-legend { display: flex; flex-wrap: wrap; gap: 6px 16px; margin: 10px 2px 0; font-size: 14px; color: var(--quiet, #8fa8c4); }
+.g-leg { display: inline-flex; align-items: center; gap: 6px; }
+.g-dot { width: 12px; height: 12px; border-radius: 50%; display: inline-block; border: 1px solid #06101d; }

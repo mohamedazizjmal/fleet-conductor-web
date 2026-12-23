@@ -14,6 +14,11 @@ jobs:
   plan:
     runs-on: ubuntu-latest
     timeout-minutes: 60
+    env:
+      # base Neo4j Aura de l'assistant IA (secrets du dépôt : Settings > Secrets and variables > Actions)
+      NEO4J_URI: ${{ secrets.NEO4J_URI }}
+      NEO4J_USER: ${{ secrets.NEO4J_USER }}
+      NEO4J_PASSWORD: ${{ secrets.NEO4J_PASSWORD }}
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-python@v5
@@ -35,3 +40,9 @@ jobs:
             git commit -m "Plan du jour $(TZ=Africa/Tunis date +%F)"
             git push
           fi
+      # réécrit les plans (dont celui du jour) dans Neo4j Aura : l'assistant IA les connaît, et l'activité
+      # quotidienne évite la mise en pause automatique de l'instance gratuite (3 jours sans activité)
+      - name: Plans dans Neo4j Aura (assistant IA)
+        if: ${{ env.NEO4J_URI != '' }}
+        continue-on-error: true
+        run: python tools/neo4j_tools.py writeback

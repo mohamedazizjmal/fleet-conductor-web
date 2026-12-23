@@ -6,3 +6,5 @@ __pycache__/
 data/meteo/
 results/journal*.txt
 .vercel/
+.env.local
+Neo4j-*.txt

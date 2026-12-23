@@ -4,6 +4,7 @@ pandas
 ortools
 plotly
 dash
+dash-cytoscape
 global-land-mask
 neo4j
 requests
