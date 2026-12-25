@@ -195,9 +195,19 @@ class Store:
             self._hs_cache[key] = load_waves(weather_path, start)
         return self._hs_cache[key]
 
-    def hs_grid(self, weather, t, res=0.25, start=None):
+    def hs_grid(self, weather, t, res=0.25, start=None, scenario=None):
+        """Houle sur la grille de la carte. D'abord le fichier houle_carte.npz du scénario (c'est lui qui sert en
+        ligne, où les prévisions brutes ne sont pas publiées), sinon calcul depuis la météo ; None si impossible."""
+        if scenario:
+            from fc.houle_carte import lire
+            got = lire(os.path.join(self.dir, scenario), t)
+            if got is not None:
+                return got
         key = (weather, int(t), res, start)
         if key not in self._hs_cache:
+            if weather.endswith((".nc", ".npz")) and not os.path.exists(weather) \
+                    and not os.path.exists(os.path.join(ROOT, weather)):
+                return None
             from global_land_mask import globe
             lats = np.arange(30 + res / 2, 46.2, res)
             lons = np.arange(-6 + res / 2, 36.5, res)

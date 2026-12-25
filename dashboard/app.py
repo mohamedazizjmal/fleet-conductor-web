@@ -485,13 +485,20 @@ def map_figure(store, sc, t, ref=None):
     S = store.scenarios[sc]
     weather = S["res"].get("meteo") or "calme"
     start = S["res"].get("meteo_debut")
-    hla, hlo, hs = store.hs_grid(weather, t, start=start)
+    try:
+        grid = store.hs_grid(weather, t, start=start, scenario=sc)
+    except Exception:  # noqa: BLE001  (fichier météo absent ou illisible : carte sans houle)
+        grid = None
     wlabel = os.path.basename(weather) + (f", départ le {start}" if start else "")
+    if grid is None:
+        wlabel += ", houle non disponible ici"
     lla, llo, land = store.land_grid()
     fig = go.Figure()
-    fig.add_trace(go.Heatmap(x=hlo, y=hla, z=hs, zmin=0, zmax=6, colorscale=SEA_SCALE, hoverongaps=False,
-                             colorbar=dict(title="Hs (m)", thickness=12, len=0.6, outlinewidth=0),
-                             hovertemplate="Hs %{z:.1f} m<extra></extra>"))
+    if grid is not None:
+        hla, hlo, hs = grid
+        fig.add_trace(go.Heatmap(x=hlo, y=hla, z=hs, zmin=0, zmax=6, colorscale=SEA_SCALE, hoverongaps=False,
+                                 colorbar=dict(title="Hs (m)", thickness=12, len=0.6, outlinewidth=0),
+                                 hovertemplate="Hs %{z:.1f} m<extra></extra>"))
     fig.add_trace(go.Heatmap(x=llo, y=lla, z=land, colorscale=[[0, "#1a2a3d"], [1, "#1a2a3d"]],
                              showscale=False, hoverinfo="skip"))
     changed = set()

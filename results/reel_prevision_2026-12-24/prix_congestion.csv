@@ -1,3 +1,2 @@
 ressource,port,jour,heure,prix_congestion_eur,sature_par_trafic_de_fond
-berth,NAP,3,11,869.74,False
-berth,TUN,2,9,11652.52,False
+berth,TUN,5,9,4118.8,False

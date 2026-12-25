@@ -8,6 +8,8 @@
    dans data/meteo/prevision_<date>.npz (~5 min ; reprise automatique si interrompu).
 2. Lance run.py avec cette météo : routes, trajets et plan optimal de la flotte (~3 min).
 3. Le scénario apparaît dans le tableau de bord : « Aujourd'hui · semaine du ... ».
+   Enregistre aussi la houle sur la grille de la carte (results/<scénario>/houle_carte.npz, ~1 Mo) :
+   c'est elle que la carte du site en ligne affiche.
 4. Nettoyage : garde les résultats des 7 derniers jours ; supprime les gros fichiers (prévision
    téléchargée, cache des routes) des jours passés.
 Si le plan du jour existe déjà, la commande ne refait rien (sauf --forcer).
@@ -58,16 +60,25 @@ def main():
     meteo = os.path.join("data", "meteo", f"prevision_{a.date}.npz")
     done = os.path.join(a.results, f"reel_prevision_{a.date}", "resultats.json")
 
+    dossier = os.path.dirname(done)
+    houle = os.path.join(dossier, "houle_carte.npz")
+
+    def telecharger():
+        print(f"1/2  Téléchargement de la prévision de vagues ({a.date} + 7 jours, Open-Meteo)…", flush=True)
+        r = subprocess.run([sys.executable, os.path.join("tools", "download_openmeteo.py"),
+                            "--start", a.date, "--days", "8", "--out", meteo])
+        if r.returncode != 0 or not os.path.exists(meteo):
+            sys.exit("Échec du téléchargement. Vérifiez la connexion Internet, puis relancez la même "
+                     "commande : elle reprend là où elle s'est arrêtée.")
+
     if os.path.exists(done) and not a.forcer:
-        print(f"Le plan du {a.date} existe déjà ({done}). Rien à faire (--forcer pour recalculer).")
+        print(f"Le plan du {a.date} existe déjà ({done}). Rien à recalculer (--forcer pour recalculer).")
+        if not os.path.exists(houle):        # plan calculé avant l'ajout de la houle pour la carte en ligne
+            if not os.path.exists(meteo):
+                telecharger()
     else:
         if a.forcer or not os.path.exists(meteo):
-            print(f"1/2  Téléchargement de la prévision de vagues ({a.date} + 7 jours, Open-Meteo)…", flush=True)
-            r = subprocess.run([sys.executable, os.path.join("tools", "download_openmeteo.py"),
-                                "--start", a.date, "--days", "8", "--out", meteo])
-            if r.returncode != 0 or not os.path.exists(meteo):
-                sys.exit("Échec du téléchargement. Vérifiez la connexion Internet, puis relancez la même "
-                         "commande : elle reprend là où elle s'est arrêtée.")
+            telecharger()
         else:
             print(f"1/2  Prévision déjà présente : {meteo}")
         print("2/2  Calcul du plan optimal de la semaine (quelques minutes)…", flush=True)
@@ -76,6 +87,11 @@ def main():
         if r.returncode != 0:
             sys.exit("Le calcul a échoué : voir le message ci-dessus.")
         print(f"Terminé : scénario « semaine du {dt.date.fromisoformat(a.date).strftime('%d/%m/%Y')} ».")
+    if os.path.isdir(dossier) and os.path.exists(meteo) and (a.forcer or not os.path.exists(houle)):
+        # houle sur la grille de la carte (~1 Mo) : la prévision brute n'est pas publiée en ligne
+        sys.path.insert(0, ROOT)
+        from fc.houle_carte import ecrire
+        print(f"Houle pour la carte : {ecrire(dossier, meteo, a.date)}")
     nettoyer(a.results, dt.date.fromisoformat(a.date))
 
 

@@ -13,3 +13,16 @@ from dashboard.app import build_app  # noqa: E402
 store = Store(os.path.join(ROOT, "results"))
 dash_app = build_app(store)
 app = dash_app.server
+
+
+@app.after_request
+def cache_cdn(resp):
+    """Les fichiers JavaScript/CSS de Dash (adresses avec empreinte de version) sont gardés par le CDN de Vercel :
+    après le premier visiteur, ils ne réveillent plus la fonction Python et arrivent beaucoup plus vite."""
+    from flask import request
+    if resp.status_code == 200 and request.method == "GET":
+        if request.path.startswith("/_dash-component-suites/"):
+            resp.headers["Vercel-CDN-Cache-Control"] = "public, max-age=31536000, immutable"
+        elif request.path.startswith("/assets/"):
+            resp.headers["Vercel-CDN-Cache-Control"] = "public, max-age=3600"
+    return resp
