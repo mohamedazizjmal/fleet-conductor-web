@@ -26,3 +26,7 @@ def cache_cdn(resp):
         elif request.path.startswith("/assets/"):
             resp.headers["Vercel-CDN-Cache-Control"] = "public, max-age=3600"
     return resp
+
+
+if __name__ == "__main__":      # en local : python app.py, puis http://127.0.0.1:8050
+    dash_app.run(host="127.0.0.1", port=8050, debug=False)
